@@ -1,0 +1,1 @@
+# Nmap 7.991 scan initiated Sun Dec 13 13:13:52 2026 as: /usr/lib/nmap/nmap --privileged -sC -sV -p- -oN images-nmap-scan.txt 192.168.56.101

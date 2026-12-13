@@ -1,3 +1,5 @@
-*.txt
-*.log
+# Dados pessoais e credenciais reais - não versionar
 wordlists/
+senhas.txt
+pass.txt
+user.txt
